@@ -625,6 +625,52 @@ class LunchResolverSuppenkulttourTest {
           ),
       )
     }
+
+    @Test
+    fun `resolve offers for week of 2026-11-30`() {
+      assertOcrOffers(
+        "2026-11-30",
+        "2026-11-30_Wochenplan_-Suppen-und-Tagesgerichte-1.png.html",
+        middlePrice = "7.00",
+        weekly =
+          listOf(
+            ExpectedOffer(
+              "Cheesy Gärtnergulasch",
+              "Käsecreme, Rinderhackfleisch, Kohlrabi, Gurken, Paprika, Tomaten und Zucchini",
+            ),
+            ExpectedOffer(
+              "Karotten-Kürbis-Curry",
+              "Gelbe und orangefarbene Möhren, Kürbis, Quinoa, rote Linsen, Kurkuma und Reis",
+              setOf("vegan"),
+            ),
+          ),
+        daily =
+          listOf(
+            ExpectedOffer(
+              "Cremige Kartoffel-Spargel-Suppe",
+              "Kartoffeln, grüne Erbsen, Spargel, Möhren, Sahne und frische Petersilie — wahlweise mit Wiener Würstchen",
+              setOf("vegetarisch"),
+            ),
+            ExpectedOffer(
+              "Pasta „Tadschikischer Laghman“",
+              "Pasta mit Hähnchenfleisch in einer orientalisch gewürzten Sauce aus Auberginen, Chinakohl, Paprika, Champignons, Möhren, Tomaten und frischem Koriander",
+            ),
+            ExpectedOffer(
+              "Toskanischer Bohneneintopf",
+              "Weiße Riesenbohnen, Fenchel, Blattspinat und Staudensellerie in einem fruchtigen Tomatensud mit Olivenöl, Knoblauch, Rosmarin und Thymian",
+              setOf("vegan"),
+            ),
+            ExpectedOffer(
+              "Französischer Hähnchentopf à la Dijon",
+              "Zartes Hähnchenfleisch, Champignons, Lauch und Kartoffeln in einer cremigen Dijon-Senf-Sahnesauce mit Estragon",
+            ),
+            ExpectedOffer(
+              "Indisches Hähnchen-Curry",
+              "Hähnchenfleisch, Apfelwürfel, Mais, Paprika, Reis, Madras-Curry und frischer Ingwer",
+            ),
+          ),
+      )
+    }
   }
 
   private data class ExpectedOffer(

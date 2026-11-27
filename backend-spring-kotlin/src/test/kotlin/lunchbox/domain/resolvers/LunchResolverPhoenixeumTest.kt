@@ -212,6 +212,24 @@ class LunchResolverPhoenixeumTest {
     )
   }
 
+  @Test
+  fun `resolve offers for week of 2026-11-30`() {
+    assertOcrOffers(
+      "2026-11-30",
+      "2026-11-30_Wochenplan_-Suppen-und-Tagesgerichte-1.png.html",
+      ExpectedOcrOffer(
+        "Schupfnudel-Kassler-Pfanne",
+        "Schupfnudeln, Kasslerwürfel, Rosenkohl, Zwiebeln und Majoran in einer cremigen Rahmsauce",
+        "8.50",
+      ),
+      ExpectedOcrOffer(
+        "Knuspriges Hähnchenschnitzel",
+        "Mit Rahmgemüse und Salzkartoffeln",
+        "9.00",
+      ),
+    )
+  }
+
   private data class ExpectedOcrOffer(
     val name: String,
     val description: String,

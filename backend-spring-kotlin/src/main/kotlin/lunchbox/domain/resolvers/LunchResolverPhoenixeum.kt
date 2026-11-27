@@ -257,11 +257,12 @@ class LunchResolverPhoenixeum(
       text.split(Regex("""\s+""")).all { it.length <= 1 }
 
   private fun isOcrAnnotation(text: String): Boolean =
-    text.matches(
-      Regex(
-        """(?i)^(?:(?:[a-zı]|\d+)\s*[,;]\s*)*(?:enth?[aä]tt|enth[aä]lt|Gluten)(?:\s+.*)?$""",
-      ),
-    )
+    text.contains("(Gluten aus Weizen)", ignoreCase = true) ||
+      text.matches(
+        Regex(
+          """(?i)^(?:(?:[a-zı]|\d+)\s*[,;]\s*)*(?:enth?[aä]tt|enth[aä]lt|Gluten)(?:\s+.*)?$""",
+        ),
+      )
 
   private fun resolveOcrDate(text: String): LocalDate? {
     StringParser.parseLocalDate(text)?.let { return it }

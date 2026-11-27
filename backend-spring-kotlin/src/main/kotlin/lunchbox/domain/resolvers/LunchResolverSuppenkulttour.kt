@@ -236,7 +236,7 @@ class LunchResolverSuppenkulttour(
           when {
             result.isEmpty() -> line
 
-            result.last() in setOf(',', '.', ';', ':') -> "$result $line"
+            result.last() in setOf(',', '.', ';', ':', '—', '–', '-') -> "$result $line"
 
             Regex("""(?i)\b(?:in|mit|aus|und|oder|für|vom|von|zum|zur|im|am|auf|an|einer|einem|eine|der|die|das)\s*$""")
               .containsMatchIn(result) -> "$result $line"
@@ -274,6 +274,7 @@ class LunchResolverSuppenkulttour(
   private fun removeLeadingOcrArtifacts(text: String): String =
     text
       .replace(Regex("""(?i)^l\s+WOC\s+"""), "")
+      .replace(Regex("""(?i)^rel\s+ag\s+"""), "")
       .replace(Regex("""^[a-zı]\s+(?=[A-ZÄÖÜ])"""), "")
 
   private fun isOcrAnnotation(text: String): Boolean =
@@ -321,7 +322,7 @@ class LunchResolverSuppenkulttour(
         .trim()
         .replace(Regex("""^[^\p{L}„]+\s*"""), "")
         .replace(Regex("""(?i)^.*OUP.*?(?=Pulled)"""), "")
-        .replace(Regex("""(?i)^(?:D'|Mtt\s+h|Donnersta|F\s+9|[CDEMS])\s+(?=[A-ZÄÖÜ„])"""), "")
+        .replace(Regex("""(?i)^(?:D'|Mtt\s+h|Donnersta|F\s+(?:9|t)|[CDEMS])\s+(?=[A-ZÄÖÜ„])"""), "")
         .replace(Regex("""^M\s*-\s*"""), "")
 
     result =
@@ -333,13 +334,14 @@ class LunchResolverSuppenkulttour(
       )
     result = result.replace(Regex("""(?i)\s+G[il]uten aus Weizen.*$"""), "")
     result = result.replace(Regex("""(?i)\s+[a-zı]*\d[a-z0-9]*$"""), "")
+    result = result.replace(Regex("""(?i)\s+ä la\b"""), " à la")
     result = result.replace(Regex("""\ssoup$""", RegexOption.IGNORE_CASE), " Soup")
     result = result.replace("Mercimek Corbası", "Mercimek Çorbası", ignoreCase = true)
     result =
       result
         .replace(Regex("""\s*,\s*[a-zı]$"""), "")
         .replace(Regex("""\s*-\s*"""), "-")
-        .trim(' ', ',', ';', '.', '-', '—', '‘')
+        .trim(' ', ',', ';', '.', '-', '—', '‘', '£')
     if (result.count { it == '„' } > result.count { it == '“' }) result += "“"
     return result
   }
