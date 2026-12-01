@@ -49,7 +49,7 @@ class LunchResolverTorney(
     request: String,
   ): ApiResponse {
     val response = apiClient.post(url, request)
-    val weeks = JSON_MAPPER.readTree(response).path("Data").path("data")
+    val weeks = JSON_MAPPER.readTree(normalizeApiResponse(response)).path("Data").path("data")
     val hasProducts = weeks.any { it.path("p").size() > 0 }
 
     val offers =
@@ -58,19 +58,19 @@ class LunchResolverTorney(
           val monday =
             week
               .path("f")
-              .stringValue("")
+              .asString("")
               .takeIf(String::isNotBlank)
               ?.let(LocalDate::parse) ?: return@flatMap emptyList()
           week
             .path("p")
             .filter(::isLunchOffer)
             .flatMap { product ->
-              val (name, descriptionFromName) = splitOfferName(product.path("name").stringValue(""))
-              val description = product.path("description").stringValue("") + descriptionFromName
+              val (name, descriptionFromName) = splitOfferName(product.path("name").asString(""))
+              val description = product.path("description").asString("") + descriptionFromName
               val price =
                 product
                   .path("price")
-                  .stringValue("")
+                  .asString("")
                   .toBigDecimalOrNull()
                   ?.let { Money.of(CurrencyUnit.EUR, it) }
               Weekday.entries.map { weekday ->
@@ -89,14 +89,21 @@ class LunchResolverTorney(
     return ApiResponse(hasProducts, offers)
   }
 
+  private fun normalizeApiResponse(response: String): String =
+    // Manche API-Antworten enthalten eine verirrte Ziffer vor dem nächsten Feldnamen.
+    response.replace(
+      Regex(""",\s*\d+(?=\s*"[^"]+"\s*:)"""),
+      ",",
+    )
+
   private data class ApiResponse(
     val hasProducts: Boolean,
     val offers: List<LunchOffer>,
   )
 
   private fun isLunchOffer(product: JsonNode): Boolean {
-    val price = product.path("price").stringValue("").toBigDecimalOrNull() ?: return false
-    val originalPrice = product.path("original_price").stringValue("").toBigDecimalOrNull() ?: return false
+    val price = product.path("price").asString("").toBigDecimalOrNull() ?: return false
+    val originalPrice = product.path("original_price").asString("").toBigDecimalOrNull() ?: return false
     return price.compareTo(originalPrice) == 0
   }
 

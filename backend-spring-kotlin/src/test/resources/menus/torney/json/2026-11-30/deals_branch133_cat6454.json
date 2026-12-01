@@ -1,0 +1,761 @@
+{
+  "Status": false,
+  "Data": {
+    "data": [
+      {
+        "now": {
+          "date": "2026-11-30 18:11:07.511599",
+          "timezone_type": 3,
+          "timezone": "Europe\/Berlin"
+        },
+        "start": {
+          "date": "2026-11-30 18:11:07.511599",
+          "timezone_type": 3,
+          "timezone": "Europe\/Berlin"
+        },
+        "end": {
+          "date": "2026-12-06 23:59:00.000000",
+          "timezone_type": 3,
+          "timezone": "Europe\/Berlin"
+        },
+        "thisWeek": true,
+        "c": "2026-11-30T00:00:00+01:00",
+        "f": "2026-11-30",
+        "formatted": "30.11.26 - 06.12.26",
+        "p": [
+          {
+            "idProduct": 43492,
+            "name": "Chillis ",
+            "description": "",
+            "fk_idCategory": 4632,
+            "price": 13.9,
+            "fk_idUnit": "3",
+            "weight": 1,
+            "specialPrice": null,
+            "fk_idMedia": 6974,
+            "fk_idVAT": 2,
+            "fk_idStore": 110,
+            "paidPerWeight": 0,
+            "hidden": 0,
+            "postalweight": null,
+            "plu": "00382",
+            "order_weight": 1,
+            "order_fk_idUnit": 6,
+            "average_weight": 100,
+            "selling_dates": 0,
+            "orderable": 1,
+            "orderable_msg": null,
+            "seasonal": 0,
+            "season_start": null,
+            "season_end": null,
+            "order_forerun_min": 0,
+            "min_order_amount": null,
+            "max_order_amount": null,
+            "created_at": null,
+            "updated_at": "2026-11-30 08:35:51",
+            "deleted_at": null,
+            "order_weight_strict": 0,
+            "quick_amounts": null,
+            "price_tiers": null,
+            "order_cutoff_time": null,
+            "external_ref": null,
+            "idDeal": 35018,
+            "fk_idProduct": 43492,
+            "start": "2026-11-30 00:00:00",
+            "end": "2026-12-05 00:00:00",
+            "newPrice": 13.9,
+            "fk_idKunde": 62,
+            "prominent": 0,
+            "sorder": 11,
+            "created": "2026-11-30 08:34:08",
+            "updated": "2026-11-30 08:34:08",
+            "fk_idParent": null,
+            "title": null,
+            "original_price": 21.7,
+            "media": [
+              {
+                "idMedia": 6974,
+                "name": "IMG_E1263.JPG",
+                "filename": "upload\/33b47a16557ff53287b8df8e1d954023.JPG",
+                "thumbnail": "upload\/T_33b47a16557ff53287b8df8e1d954023.JPG",
+                "created": "2023-11-23 09:47:52",
+                "type": "image\/jpeg",
+                "size": 2947576,
+                "width": 2268,
+                "height": 4032,
+                "ownerID": 62,
+                "mediaCategory": null,
+                "updated_at": null,
+                "deleted_at": null,
+                "sha256": null
+              }
+            ],
+            "lunch": [],
+            "dealable": true,
+            "lunchable": false,
+            "deal": [
+              {
+                "idDeal": 35018,
+                "fk_idProduct": 43492,
+                "start": "2026-11-30 00:00:00",
+                "end": "2026-12-05 00:00:00",
+                "hidden": 0,
+                "newPrice": 13.9,
+                "fk_idKunde": 62,
+                "fk_idStore": 110,
+                "prominent": 0,
+                "sorder": 11,
+                "created": "2026-11-30 08:34:08",
+                "updated": "2026-11-30 08:34:08",
+                "fk_idParent": null,
+                "title": null,
+                "deleted_at": null
+              }
+            ],
+            "vat": [
+              {
+                "idVAT": 2,
+                "name": "7%",
+                "pc": 0.07,
+                "pcf": 7
+              }
+            ],
+            "unit": [
+              {
+                "idUnit": 3,
+                "name": "kg",
+                "fullname": "Kilogramm",
+                "preselections": "[{\"name\":\"\",\"count\":1},{\"name\":\"\",\"count\":2},{\"name\":\"\",\"count\":3},{\"name\":\"\",\"count\":4},{\"name\":\"\",\"count\":5}]",
+                "devide": 1,
+                "multip": 0.001
+              }
+            ],
+            "order_unit": [
+              {
+                "idUnit": 6,
+                "name": "Stk.",
+                "fullname": "Stück",
+                "preselections": "[{\"name\":\"\",\"count\":1},{\"name\":\"\",\"count\":2},{\"name\":\"\",\"count\":3},{\"name\":\"\",\"count\":4},{\"name\":\"\",\"count\":5}]",
+                "devide": 0,
+                "multip": 1
+              }
+            ]
+          },
+          {
+            "idProduct": 58886,
+            "name": "Cordon Bleu",
+            "description": "ca. 80g \/ Stück",
+            "fk_idCategory": 5656,
+            "price": 13.9,
+            "fk_idUnit": "3",
+            "weight": 1,
+            "specialPrice": null,
+            "fk_idMedia": 67,
+            "fk_idVAT": 2,
+            "fk_idStore": 110,
+            "paidPerWeight": 0,
+            "hidden": 0,
+            "postalweight": null,
+            "plu": "00170",
+            "order_weight": 1,
+            "order_fk_idUnit": 6,
+            "average_weight": 80,
+            "selling_dates": 0,
+            "orderable": 1,
+            "orderable_msg": null,
+            "seasonal": 0,
+            "season_start": null,
+            "season_end": null,
+            "order_forerun_min": 0,
+            "min_order_amount": null,
+            "max_order_amount": null,
+            "created_at": null,
+            "updated_at": "2026-11-30 08:35:32",
+            "deleted_at": null,
+            "order_weight_strict": 0,
+            "quick_amounts": null,
+            "price_tiers": null,
+            "order_cutoff_time": null,
+            "external_ref": null,
+            "idDeal": 35016,
+            "fk_idProduct": 58886,
+            "start": "2026-11-30 00:00:00",
+            "end": "2026-12-05 00:00:00",
+            "newPrice": 13.9,
+            "fk_idKunde": 62,
+            "prominent": 0,
+            "sorder": 9,
+            "created": "2026-11-30 08:33:35",
+            "updated": "2026-11-30 08:33:35",
+            "fk_idParent": null,
+            "title": null,
+            "original_price": 14,
+            "media": [
+              {
+                "idMedia": 67,
+                "name": "platzhalter.png",
+                "filename": "upload\/5390add1fafd759960c71305b9977d47.png",
+                "thumbnail": "upload\/T_5390add1fafd759960c71305b9977d47.png",
+                "created": "2020-11-20 09:31:41",
+                "type": "image\/png",
+                "size": 7615,
+                "width": 300,
+                "height": 300,
+                "ownerID": null,
+                "mediaCategory": "PIKTO",
+                "updated_at": null,
+                "deleted_at": null,
+                "sha256": null
+              }
+            ],
+            "lunch": [],
+            "dealable": true,
+            "lunchable": false,
+            "deal": [
+              {
+                "idDeal": 35016,
+                "fk_idProduct": 58886,
+                "start": "2026-11-30 00:00:00",
+                "end": "2026-12-05 00:00:00",
+                "hidden": 0,
+                "newPrice": 13.9,
+                "fk_idKunde": 62,
+                "fk_idStore": 110,
+                "prominent": 0,
+                "sorder": 9,
+                "created": "2026-11-30 08:33:35",
+                "updated": "2026-11-30 08:33:35",
+                "fk_idParent": null,
+                "title": null,
+                "deleted_at": null
+              }
+            ],
+            "vat": [
+              {
+                "idVAT": 2,
+                "name": "7%",
+                "pc": 0.07,
+                "pcf": 7
+              }
+            ],
+            "unit": [
+              {
+                "idUnit": 3,
+                "name": "kg",
+                "fullname": "Kilogramm",
+                "preselections": "[{\"name\":\"\",\"count\":1},{\"name\":\"\",\"count\":2},{\"name\":\"\",\"count\":3},{\"name\":\"\",\"count\":4},{\"name\":\"\",\"count\":5}]",
+                "devide": 1,
+                "multip": 0.001
+              }
+            ],
+            "order_unit": [
+              {
+                "idUnit": 6,
+                "name": "Stk.",
+                "fullname": "Stück",
+                "preselections": "[{\"name\":\"\",\"count\":1},{\"name\":\"\",\"count\":2},{\"name\":\"\",\"count\":3},{\"name\":\"\",\"count\":4},{\"name\":\"\",\"count\":5}]",
+                "devide": 0,
+                "multip": 1
+              }
+            ]
+          },
+          {
+            "idProduct": 43552,
+            "name": "Kasslerkamm im Stück",
+            "description": "",
+            "fk_idCategory": 4638,
+            "price": 6.9,
+            "fk_idUnit": "3",
+            "weight": 1,
+            "specialPrice": null,
+            "fk_idMedia": 6712,
+            "fk_idVAT": 2,
+            "fk_idStore": 110,
+            "paidPerWeight": 0,
+            "hidden": 0,
+            "postalweight": null,
+            "plu": "00102",
+            "order_weight": 1,
+            "order_fk_idUnit": 3,
+            "average_weight": 0,
+            "selling_dates": 0,
+            "orderable": 1,
+            "orderable_msg": null,
+            "seasonal": 0,
+            "season_start": null,
+            "season_end": null,
+            "order_forerun_min": 0,
+            "min_order_amount": null,
+            "max_order_amount": null,
+            "created_at": null,
+            "updated_at": "2026-11-06 22:21:55",
+            "deleted_at": null,
+            "order_weight_strict": 0,
+            "quick_amounts": null,
+            "price_tiers": null,
+            "order_cutoff_time": null,
+            "external_ref": null,
+            "idDeal": 35014,
+            "fk_idProduct": 43552,
+            "start": "2026-11-30 00:00:00",
+            "end": "2026-12-05 00:00:00",
+            "newPrice": 6.9,
+            "fk_idKunde": 62,
+            "prominent": 0,
+            "sorder": 7,
+            "created": "2026-11-30 08:33:07",
+            "updated": "2026-11-30 08:33:07",
+            "fk_idParent": null,
+            "title": null,
+            "original_price": 11.8,
+            "media": [
+              {
+                "idMedia": 6712,
+                "name": "IMG_7809.jpg",
+                "filename": "upload\/aedeff8fd1982ba99c711d63c1ed396f.jpg",
+                "thumbnail": "upload\/T_aedeff8fd1982ba99c711d63c1ed396f.jpg",
+                "created": "2023-09-26 10:39:07",
+                "type": "image\/jpeg",
+                "size": 1787609,
+                "width": 3024,
+                "height": 4032,
+                "ownerID": 62,
+                "mediaCategory": null,
+                "updated_at": null,
+                "deleted_at": null,
+                "sha256": null
+              }
+            ],
+            "lunch": [],
+            "dealable": true,
+            "lunchable": false,
+            "deal": [
+              {
+                "idDeal": 35014,
+                "fk_idProduct": 43552,
+                "start": "2026-11-30 00:00:00",
+                "end": "2026-12-05 00:00:00",
+                "hidden": 0,
+                "newPrice": 6.9,
+                "fk_idKunde": 62,
+                "fk_idStore": 110,
+                "prominent": 0,
+                "sorder": 7,
+                "created": "2026-11-30 08:33:07",
+                "updated": "2026-11-30 08:33:07",
+                "fk_idParent": null,
+                "title": null,
+                "deleted_at": null
+              }
+            ],
+            "vat": [
+              {
+                "idVAT": 2,
+                "name": "7%",
+                "pc": 0.07,
+                "pcf": 7
+              }
+            ],
+            "unit": [
+              {
+                "idUnit": 3,
+                "name": "kg",
+                "fullname": "Kilogramm",
+                "preselections": "[{\"name\":\"\",\"count\":1},{\"name\":\"\",\"count\":2},{\"name\":\"\",\"count\":3},{\"name\":\"\",\"count\":4},{\"name\":\"\",\"count\":5}]",
+                "devide": 1,
+                "multip": 0.001
+              }
+            ],
+            "order_unit": [
+              {
+                "idUnit": 3,
+                "name": "kg",
+                "fullname": "Kilogramm",
+                "preselections": "[{\"name\":\"\",\"count\":1},{\"name\":\"\",\"count\":2},{\"name\":\"\",\"count\":3},{\"name\":\"\",\"count\":4},{\"name\":\"\",\"count\":5}]",
+                "devide": 1,
+                "multip": 0.001
+              }
+            ]
+          },
+          {
+            "idProduct": 67761,
+            "name": "Kasslerkamm in Scheiben",
+            "description": "",
+            "fk_idCategory": 4638,
+            "price": 7.9,
+            "fk_idUnit": "3",
+            "weight": 1,
+            "specialPrice": null,
+            "fk_idMedia": 6712,
+            "fk_idVAT": 2,
+            "fk_idStore": 110,
+            "paidPerWeight": 0,
+            "hidden": 0,
+            "postalweight": null,
+            "plu": "00113",
+            "order_weight": 100,
+            "order_fk_idUnit": 4,
+            "average_weight": 0,
+            "selling_dates": 0,
+            "orderable": 1,
+            "orderable_msg": null,
+            "seasonal": 0,
+            "season_start": null,
+            "season_end": null,
+            "order_forerun_min": 0,
+            "min_order_amount": null,
+            "max_order_amount": null,
+            "created_at": null,
+            "updated_at": "2026-11-06 22:21:55",
+            "deleted_at": null,
+            "order_weight_strict": 0,
+            "quick_amounts": null,
+            "price_tiers": null,
+            "order_cutoff_time": null,
+            "external_ref": null,
+            "idDeal": 35015,
+            "fk_idProduct": 67761,
+            "start": "2026-11-30 00:00:00",
+            "end": "2026-12-05 00:00:00",
+            "newPrice": 7.9,
+            "fk_idKunde": 62,
+            "prominent": 0,
+            "sorder": 8,
+            "created": "2026-11-30 08:33:21",
+            "updated": "2026-11-30 08:33:21",
+            "fk_idParent": null,
+            "title": null,
+            "original_price": 12.1,
+            "media": [
+              {
+                "idMedia": 6712,
+                "name": "IMG_7809.jpg",
+                "filename": "upload\/aedeff8fd1982ba99c711d63c1ed396f.jpg",
+                "thumbnail": "upload\/T_aedeff8fd1982ba99c711d63c1ed396f.jpg",
+                "created": "2023-09-26 10:39:07",
+                "type": "image\/jpeg",
+                "size": 1787609,
+                "width": 3024,
+                "height": 4032,
+                "ownerID": 62,
+                "mediaCategory": null,
+                "updated_at": null,
+                "deleted_at": null,
+                "sha256": null
+              }
+            ],
+            "lunch": [],
+            "dealable": true,
+            "lunchable": false,
+            "deal": [
+              {
+                "idDeal": 35015,
+                "fk_idProduct": 67761,
+                "start": "2026-11-30 00:00:00",
+                "end": "2026-12-05 00:00:00",
+                "hidden": 0,
+                "newPrice": 7.9,
+                "fk_idKunde": 62,
+                "fk_idStore": 110,
+                "prominent": 0,
+                "sorder": 8,
+                "created": "2026-11-30 08:33:21",
+                "updated": "2026-11-30 08:33:21",
+                "fk_idParent": null,
+                "title": null,
+                "deleted_at": null
+              }
+            ],
+            "vat": [
+              {
+                "idVAT": 2,
+                "name": "7%",
+                "pc": 0.07,
+                "pcf": 7
+              }
+            ],
+            "unit": [
+              {
+                "idUnit": 3,
+                "name": "kg",
+                "fullname": "Kilogramm",
+                "preselections": "[{\"name\":\"\",\"count\":1},{\"name\":\"\",\"count\":2},{\"name\":\"\",\"count\":3},{\"name\":\"\",\"count\":4},{\"name\":\"\",\"count\":5}]",
+                "devide": 1,
+                "multip": 0.001
+              }
+            ],
+            "order_unit": [
+              {
+                "idUnit": 4,
+                "name": "g",
+                "fullname": "Gramm",
+                "preselections": "[{\"name\":\"\",\"count\":100},{\"name\":\"\",\"count\":150},{\"name\":\"\",\"count\":200},{\"name\":\"\",\"count\":250},{\"name\":\"\",\"count\":500}]",
+                "devide": 1,
+                "multip": 1
+              }
+            ]
+          },
+          {
+            "idProduct": 43493,
+            "name": "Leberwurst fein ",
+            "description": "",
+            "fk_idCategory": 4632,
+            "price": 13.9,
+            "fk_idUnit": "3",
+            "weight": 1,
+            "specialPrice": null,
+            "fk_idMedia": 67,
+            "fk_idVAT": 2,
+            "fk_idStore": 110,
+            "paidPerWeight": 0,
+            "hidden": 0,
+            "postalweight": null,
+            "plu": "00306",
+            "order_weight": 100,
+            "order_fk_idUnit": 4,
+            "average_weight": 0,
+            "selling_dates": 0,
+            "orderable": 1,
+            "orderable_msg": null,
+            "seasonal": 0,
+            "season_start": null,
+            "season_end": null,
+            "order_forerun_min": 0,
+            "min_order_amount": null,
+            "max_order_amount": null,
+            "created_at": null,
+            "updated_at": "2026-11-06 22:21:55",
+            "deleted_at": null,
+            "order_weight_strict": 0,
+            "quick_amounts": null,
+            "price_tiers": null,
+            "order_cutoff_time": null,
+            "external_ref": null,
+            "idDeal": 35017,
+            "fk_idProduct": 43493,
+            "start": "2026-11-30 00:00:00",
+            "end": "2026-12-05 00:00:00",
+            "newPrice": 13.9,
+            "fk_idKunde": 62,
+            "prominent": 0,
+            "sorder": 10,
+            "created": "2026-11-30 08:33:52",
+            "updated": "2026-11-30 08:33:52",
+            "fk_idParent": null,
+            "title": null,
+            "original_price": 19.5,
+            "media": [
+              {
+                "idMedia": 67,
+                "name": "platzhalter.png",
+                "filename": "upload\/5390add1fafd759960c71305b9977d47.png",
+                "thumbnail": "upload\/T_5390add1fafd759960c71305b9977d47.png",
+                "created": "2020-11-20 09:31:41",
+                "type": "image\/png",
+                "size": 7615,
+                "width": 300,
+                "height": 300,
+                "ownerID": null,
+                "mediaCategory": "PIKTO",
+                "updated_at": null,
+                "deleted_at": null,
+                "sha256": null
+              }
+            ],
+            "lunch": [],
+            "dealable": true,
+            "lunchable": false,
+            "deal": [
+              {
+                "idDeal": 35017,
+                "fk_idProduct": 43493,
+                "start": "2026-11-30 00:00:00",
+                "end": "2026-12-05 00:00:00",
+                "hidden": 0,
+                "newPrice": 13.9,
+                "fk_idKunde": 62,
+                "fk_idStore": 110,
+                "prominent": 0,
+                "sorder": 10,
+                "created": "2026-11-30 08:33:52",
+                "updated": "2026-11-30 08:33:52",
+                "fk_idParent": null,
+                "title": null,
+                "deleted_at": null
+              }
+            ],
+            "vat": [
+              {
+                "idVAT": 2,
+                "name": "7%",
+                "pc": 0.07,
+                "pcf": 7
+              }
+            ],
+            "unit": [
+              {
+                "idUnit": 3,
+                "name": "kg",
+                "fullname": "Kilogramm",
+                "preselections": "[{\"name\":\"\",\"count\":1},{\"name\":\"\",\"count\":2},{\"name\":\"\",\"count\":3},{\"name\":\"\",\"count\":4},{\"name\":\"\",\"count\":5}]",
+                "devide": 1,
+                "multip": 0.001
+              }
+            ],
+            "order_unit": [
+              {
+                "idUnit": 4,
+                "name": "g",
+                "fullname": "Gramm",
+                "preselections": "[{\"name\":\"\",\"count\":100},{\"name\":\"\",\"count\":150},{\"name\":\"\",\"count\":200},{\"name\":\"\",\"count\":250},{\"name\":\"\",\"count\":500}]",
+                "devide": 1,
+                "multip": 1
+              }
+            ]
+          },
+          {
+            "idProduct": 44262,
+            "name": "Schmorbratensalat",
+            "description": "",
+            "fk_idCategory": 4684,
+            "price": 16.9,
+            "fk_idUnit": "3",
+            "weight": 1,
+            "specialPrice": null,
+            "fk_idMedia": 67,
+            "fk_idVAT": 2,
+            "fk_idStore": 110,
+            "paidPerWeight": 0,
+            "hidden": 0,
+            "postalweight": null,
+            "plu": "02251",
+            "order_weight": 100,
+            "order_fk_idUnit": 4,
+            "average_weight": 0,
+            "selling_dates": 0,
+            "orderable": 1,
+            "orderable_msg": null,
+            "seasonal": 0,
+            "season_start": null,
+            "season_end": null,
+            "order_forerun_min": 0,
+            "min_order_amount": null,
+            "max_order_amount": null,
+            "created_at": null,
+            "updated_at": "2026-11-06 22:21:55",
+            "deleted_at": null,
+            "order_weight_strict": 0,
+            "quick_amounts": null,
+            "price_tiers": null,
+            "order_cutoff_time": null,
+            "external_ref": null,
+            "idDeal": 34792,
+            "fk_idProduct": 44262,
+            "start": "2026-11-23 00:00:00",
+            "end": "2026-12-05 00:00:00",
+            "newPrice": 16.9,
+            "fk_idKunde": 62,
+            "prominent": 0,
+            "sorder": 4,
+            "created": "2026-11-23 07:14:36",
+            "updated": "2026-11-30 08:34:30",
+            "fk_idParent": null,
+            "title": null,
+            "original_price": 18.7,
+            "media": [
+              {
+                "idMedia": 67,
+                "name": "platzhalter.png",
+                "filename": "upload\/5390add1fafd759960c71305b9977d47.png",
+                "thumbnail": "upload\/T_5390add1fafd759960c71305b9977d47.png",
+                "created": "2020-11-20 09:31:41",
+                "type": "image\/png",
+                "size": 7615,
+                "width": 300,
+                "height": 300,
+                "ownerID": null,
+                "mediaCategory": "PIKTO",
+                "updated_at": null,
+                "deleted_at": null,
+                "sha256": null
+              }
+            ],
+            "lunch": [],
+            "dealable": true,
+            "lunchable": false,
+            "deal": [
+              {
+                "idDeal": 34792,
+                "fk_idProduct": 44262,
+                "start": "2026-11-23 00:00:00",
+                "end": "2026-12-05 00:00:00",
+                "hidden": 0,
+                "newPrice": 16.9,
+                "fk_idKunde": 62,
+                "fk_idStore": 110,
+                "prominent": 0,
+                "sorder": 4,
+                "created": "2026-11-23 07:14:36",
+                "updated": "2026-11-30 08:34:30",
+                "fk_idParent": null,
+                "title": null,
+                "deleted_at": null
+              }
+            ],
+            "vat": [
+              {
+                "idVAT": 2,
+                "name": "7%",
+                "pc": 0.07,
+                "pcf": 7
+              }
+            ],
+            "unit": [
+              {
+                "idUnit": 3,
+                "name": "kg",
+                "fullname": "Kilogramm",
+                "preselections": "[{\"name\":\"\",\"count\":1},{\"name\":\"\",\"count\":2},{\"name\":\"\",\"count\":3},{\"name\":\"\",\"count\":4},{\"name\":\"\",\"count\":5}]",
+                "devide": 1,
+                "multip": 0.001
+              }
+            ],
+            "order_unit": [
+              {
+                "idUnit": 4,
+                "name": "g",
+                "fullname": "Gramm",
+                "preselections": "[{\"name\":\"\",\"count\":100},{\"name\":\"\",\"count\":150},{\"name\":\"\",\"count\":200},{\"name\":\"\",\"count\":250},{\"name\":\"\",\"count\":500}]",
+                "devide": 1,
+                "multip": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "now": {
+          "date": "2026-11-30 18:11:07.511599",
+          "timezone_type": 3,
+          "timezone": "Europe\/Berlin"
+        },
+        "start": {
+          "date": "2026-12-07 00:00:00.000000",
+          "timezone_type": 3,
+          "timezone": "Europe\/Berlin"
+        },
+        "end": {
+          "date": "2026-12-13 23:59:00.000000",
+          "timezone_type": 3,
+          "timezone": "Europe\/Berlin"
+        },
+        "thisWeek": false,
+        "c": "2026-12-07T00:00:00+01:00",
+        "f": "2026-12-07",
+        "formatted": "07.12.26 - 13.12.26",
+        "p": []
+      }
+    ]
+  },
+  "Msg": null
+}

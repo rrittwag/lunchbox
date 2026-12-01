@@ -280,6 +280,116 @@ class LunchResolverTorneyTest {
       )
   }
 
+  @Test
+  fun `resolve offers for week of 2026-11-30`() {
+    val url = javaClass.getResource("/menus/torney/json/2026-11-30/lunch_branch133_cat6454.json")
+    val week = weekOf("2026-11-30")
+
+    val offers = resolver().resolveFromApi(url)
+
+    offers shouldHaveSize 10
+    offers shouldContain
+      LunchOffer(
+        0,
+        "Schichtkohl",
+        "mit Salzkartoffeln",
+        week.monday,
+        euro("6.90"),
+        emptySet(),
+        providerId,
+      )
+    offers shouldContain
+      LunchOffer(
+        0,
+        "Schichtkohl",
+        "mit Salzkartoffeln",
+        week.tuesday,
+        euro("6.90"),
+        emptySet(),
+        providerId,
+      )
+    offers shouldContain
+      LunchOffer(
+        0,
+        "Schichtkohl",
+        "mit Salzkartoffeln",
+        week.wednesday,
+        euro("6.90"),
+        emptySet(),
+        providerId,
+      )
+    offers shouldContain
+      LunchOffer(
+        0,
+        "Schichtkohl",
+        "mit Salzkartoffeln",
+        week.thursday,
+        euro("6.90"),
+        emptySet(),
+        providerId,
+      )
+    offers shouldContain
+      LunchOffer(
+        0,
+        "Schichtkohl",
+        "mit Salzkartoffeln",
+        week.friday,
+        euro("6.90"),
+        emptySet(),
+        providerId,
+      )
+    offers shouldContain
+      LunchOffer(
+        0,
+        "Schweineschnitzel",
+        "mit Rahmgemüse & Salzkartoffeln",
+        week.monday,
+        euro("8.90"),
+        emptySet(),
+        providerId,
+      )
+    offers shouldContain
+      LunchOffer(
+        0,
+        "Schweineschnitzel",
+        "mit Rahmgemüse & Salzkartoffeln",
+        week.tuesday,
+        euro("8.90"),
+        emptySet(),
+        providerId,
+      )
+    offers shouldContain
+      LunchOffer(
+        0,
+        "Schweineschnitzel",
+        "mit Rahmgemüse & Salzkartoffeln",
+        week.wednesday,
+        euro("8.90"),
+        emptySet(),
+        providerId,
+      )
+    offers shouldContain
+      LunchOffer(
+        0,
+        "Schweineschnitzel",
+        "mit Rahmgemüse & Salzkartoffeln",
+        week.thursday,
+        euro("8.90"),
+        emptySet(),
+        providerId,
+      )
+    offers shouldContain
+      LunchOffer(
+        0,
+        "Schweineschnitzel",
+        "mit Rahmgemüse & Salzkartoffeln",
+        week.friday,
+        euro("8.90"),
+        emptySet(),
+        providerId,
+      )
+  }
+
   // --- old implementation ---
 
   @Test
