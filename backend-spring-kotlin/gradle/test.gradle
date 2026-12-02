@@ -15,7 +15,7 @@ dependencies {
 
   // external
   testImplementation 'org.springframework.boot:spring-boot-starter-restclient-test'
-  testImplementation 'com.squareup.okhttp3:mockwebserver:5.5.0'
+  testImplementation 'com.squareup.okhttp3:mockwebserver:5.5.1'
 
   // TestContainers for integration tests
   testIntegrationImplementation platform("org.testcontainers:testcontainers-bom:2.0.5")
