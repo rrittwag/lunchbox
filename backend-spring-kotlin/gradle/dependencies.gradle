@@ -1,12 +1,10 @@
 // -------------------
 //   Abhängigkeiten der Applikation
 // -------------------
-ext.springBootVersion = '4.2.0'
-
 repositories { mavenCentral() }
 dependencies {
   // Spring Boot BOM
-  implementation platform("org.springframework.boot:spring-boot-dependencies:${springBootVersion}")
+  implementation platform('org.springframework.boot:spring-boot-dependencies:4.2.0')
 
   // Kotlin
   implementation 'tools.jackson.module:jackson-module-kotlin'
