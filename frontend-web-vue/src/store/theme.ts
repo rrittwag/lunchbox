@@ -18,11 +18,16 @@ export const useTheme = defineStore('theme', () => {
   const colorScheme = ref<ColorScheme>('system')
 
   // TODO: register listener for media query
-  if (colorScheme.value === 'system' && window?.matchMedia)
-    colorScheme.value = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  if (colorScheme.value === 'system' && window?.matchMedia) {
+    colorScheme.value = window.matchMedia('(prefers-color-scheme: dark)').matches
+      ? 'dark'
+      : 'light'
+  }
 
   // TODO: Theme von ColorScheme lösen?
-  setCurrentTheme(colorScheme.value === 'dark' ? THEME_BLUE_DARK : THEME_RED)
+  setCurrentTheme(colorScheme.value === 'dark'
+    ? THEME_BLUE_DARK
+    : THEME_RED)
 
   // TODO: Umstellen auf Tailwind Dark Mode 'class'? -> https://tailwindcss.com/docs/dark-mode
   function setCurrentTheme(newTheme?: Theme) {
@@ -45,7 +50,12 @@ export const useTheme = defineStore('theme', () => {
   }
 
   return {
-    themes: computed(() => [THEME_RED, THEME_GREEN, THEME_BLUE, THEME_BLUE_DARK]),
+    themes: computed(() => [
+      THEME_RED,
+      THEME_GREEN,
+      THEME_BLUE,
+      THEME_BLUE_DARK,
+    ]),
     currentTheme,
     setCurrentTheme,
     colorScheme,

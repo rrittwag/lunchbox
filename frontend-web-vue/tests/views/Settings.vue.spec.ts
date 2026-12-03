@@ -8,7 +8,9 @@ it('renders', () => {
   useTheme().$patch({ currentTheme: THEME_RED, colorScheme: 'system' })
 
   const { getByRole } = render(Settings, {
-    global: { plugins: [pinia] },
+    global: {
+      plugins: [pinia],
+    },
   })
 
   expect(getByRole('heading', { level: 1 })).toHaveTextContent('Einstellungen')

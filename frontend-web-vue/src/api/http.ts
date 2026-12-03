@@ -39,9 +39,13 @@ export async function fetchWithTimeout(
     if (!response.ok) {
       // when 4xx/5xx response, Spring backend answers with ApiError (prop 'name' excluded)
       const contentType = response.headers.get('content-type') || ''
-      if (contentType.startsWith('application/json'))
+      if (contentType.startsWith('application/json')) {
         // eslint-disable-next-line prefer-promise-reject-errors
-        return Promise.reject({ name: 'ApiError', ...(await response.json()) })
+        return Promise.reject({
+          name: 'ApiError',
+          ...(await response.json()),
+        })
+      }
       return Promise.reject(createApiError(response.status, url, await response.text()))
     }
     return response

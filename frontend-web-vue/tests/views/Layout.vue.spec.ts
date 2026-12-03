@@ -7,7 +7,9 @@ it('renders', () => {
   const pinia = createTestingPinia()
 
   const { getByRole } = render(Layout, {
-    global: { plugins: [pinia, router] },
+    global: {
+      plugins: [pinia, router],
+    },
   })
 
   expect(getByRole('banner')).toBeInTheDocument()

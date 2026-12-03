@@ -34,7 +34,9 @@ const nextDay = computed(() => lunchDays.value.filter(day => day > selectedDay.v
 const selectedDayAsISOString = computed(() => formatToISODate(selectedDay.value))
 
 function onDaySelected(direction: DaySelectorDirection) {
-  const gotoDay = direction === 'next' ? nextDay.value : prevDay.value
+  const gotoDay = direction === 'next'
+    ? nextDay.value
+    : prevDay.value
   if (!gotoDay)
     return
 

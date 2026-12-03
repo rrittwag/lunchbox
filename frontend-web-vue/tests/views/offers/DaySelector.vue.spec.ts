@@ -44,7 +44,9 @@ it('emits change event WHEN click previous day', async () => {
 
   await user.click(getByRole('button', { name: LABEL_GO_TO_PREVIOUS_DAY }))
 
-  expect(emitted()).toHaveProperty('change', [[DaySelectorDirection.PREVIOUS]])
+  expect(emitted()).toHaveProperty('change', [
+    [DaySelectorDirection.PREVIOUS],
+  ])
 })
 
 it('emits change event WHEN click next day', async () => {
@@ -55,7 +57,9 @@ it('emits change event WHEN click next day', async () => {
 
   await user.click(getByRole('button', { name: LABEL_GO_TO_NEXT_DAY }))
 
-  expect(emitted()).toHaveProperty('change', [[DaySelectorDirection.NEXT]])
+  expect(emitted()).toHaveProperty('change', [
+    [DaySelectorDirection.NEXT],
+  ])
 })
 
 it('emits change event WHEN pressing left arrow key', async () => {
@@ -66,7 +70,9 @@ it('emits change event WHEN pressing left arrow key', async () => {
 
   await user.keyboard('[ArrowLeft]')
 
-  expect(emitted()).toHaveProperty('change', [[DaySelectorDirection.PREVIOUS]])
+  expect(emitted()).toHaveProperty('change', [
+    [DaySelectorDirection.PREVIOUS],
+  ])
 })
 
 it('emits change event WHEN pressing right arrow key', async () => {
@@ -77,5 +83,7 @@ it('emits change event WHEN pressing right arrow key', async () => {
 
   await user.keyboard('[ArrowRight]')
 
-  expect(emitted()).toHaveProperty('change', [[DaySelectorDirection.NEXT]])
+  expect(emitted()).toHaveProperty('change', [
+    [DaySelectorDirection.NEXT],
+  ])
 })

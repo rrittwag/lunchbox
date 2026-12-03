@@ -5,7 +5,10 @@ import OfferBox from '@/views/offers/OfferBox.vue'
 
 it('renders', () => {
   const { getByRole } = render(OfferBox, {
-    props: { provider: mensa, offers: [gyros, soljanka] },
+    props: {
+      provider: mensa,
+      offers: [gyros, soljanka],
+    },
   })
 
   const offerbox = getByRole('article')
@@ -28,7 +31,10 @@ it('renders just title WHEN offers are empty', () => {
 
 it('hides details for screen size XS', () => {
   const { queryAllByRole } = render(OfferBox, {
-    props: { provider: mensa, offers: [gyros, soljanka] },
+    props: {
+      provider: mensa,
+      offers: [gyros, soljanka],
+    },
   })
 
   // FIXME: "aria-expanded" is not supported on role "article"
@@ -39,7 +45,10 @@ it('hides details for screen size XS', () => {
 it('wHEN clicked  THEN show details for screen size XS', async () => {
   const user = userEvent.setup()
   const { getByRole, queryAllByRole } = render(OfferBox, {
-    props: { provider: mensa, offers: [gyros, soljanka] },
+    props: {
+      provider: mensa,
+      offers: [gyros, soljanka],
+    },
   })
   expect(queryAllByRole('note')).toHaveLength(0)
 
