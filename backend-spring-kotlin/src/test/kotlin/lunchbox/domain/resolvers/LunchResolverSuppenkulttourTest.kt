@@ -671,6 +671,52 @@ class LunchResolverSuppenkulttourTest {
           ),
       )
     }
+
+    @Test
+    fun `resolve offers for week of 2026-12-07`() {
+      assertOcrOffers(
+        "2026-12-07",
+        "2026-12-07_07.12.png.html",
+        middlePrice = "7.00",
+        weekly =
+          listOf(
+            ExpectedOffer(
+              "Alpenkäse-Hacktopf",
+              "Rinderhackfleisch, Kartoffeln, Lauch, Möhren, Sellerie und gelbe Wachsbrechbohnen, verfeinert mit würzigem Bergkäse, Schmelzkäse, Frischkäse und einer Prise Muskat.",
+            ),
+            ExpectedOffer(
+              "Indisches Blumenkohl-Curry",
+              "Kartoffeln, Süßkartoffeln, Blumenkohl und Möhren in cremiger Kokosmilch, abgeschmeckt mit Kurkuma, Ingwer, Curry und frischem Koriander.",
+              setOf("vegan"),
+            ),
+          ),
+        daily =
+          listOf(
+            ExpectedOffer(
+              "Zucchini-Creme",
+              "Cremig pürierte Zucchini und Kartoffeln, verfeinert mit Sahne, Muskat und Kürbiskernöl als Topping.",
+              setOf("vegetarisch"),
+            ),
+            ExpectedOffer(
+              "Pasta „Pollo Toscana“",
+              "Zarte Hähnchenbrust mit getrockneten Tomaten, Blattspinat, Champignons und roten Zwiebeln in einer cremigen Tomaten-Frischkäse-Soße, verfeinert mit Knoblauch, italienischen Kräutern und Parmesan, dazu Pasta.",
+            ),
+            ExpectedOffer(
+              "Persischer Kichererbsen-Topf",
+              "Kichererbsen, Auberginen, rote Linsen, Möhren, Tomaten und Blattspinat, orientalisch, abgeschmeckt mit Kurkuma, Kreuzkümmel, getrockneten Limetten, frischer Petersilie und Koriander.",
+              setOf("vegan"),
+            ),
+            ExpectedOffer(
+              "Thai Coconut Chicken",
+              "Zartes Hähnchenfleisch mit Paprika, Möhren, Zuckerschoten und Reis in einer cremigen Kokosbrühe mit rotem Thai-Curry, Ingwer und Limette.",
+            ),
+            ExpectedOffer(
+              "Böhmischer Gulaschtopf",
+              "Zart geschmortes Rind- und Schweinefleisch mit Kartoffeln, Paprika, Zwiebeln und Champignons, verfeinert mit Majoran, Kümmel und edelsüßem Paprika.",
+            ),
+          ),
+      )
+    }
   }
 
   private data class ExpectedOffer(

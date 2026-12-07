@@ -304,11 +304,22 @@ class LunchResolverSuppenkulttour(
         .replace('l', 'i')
         .filter { it.isLetter() }
     return when {
-      normalized.startsWith("montag") || normalized.startsWith("mntag") -> Weekday.MONTAG
-      normalized.startsWith("dienstag") || normalized.startsWith("ienstag") -> Weekday.DIENSTAG
-      normalized.startsWith("mittwoch") || normalized.startsWith("mittwch") -> Weekday.MITTWOCH
+      normalized.startsWith(
+        "montag",
+      ) || normalized.startsWith("monta") || normalized.startsWith("mntag") -> Weekday.MONTAG
+
+      normalized.startsWith(
+        "dienstag",
+      ) || normalized.startsWith("diensta") || normalized.startsWith("ienstag") -> Weekday.DIENSTAG
+
+      normalized.startsWith(
+        "mittwoch",
+      ) || normalized.startsWith("mittwoc") || normalized.startsWith("mittwch") -> Weekday.MITTWOCH
+
       normalized.startsWith("donnersta") || normalized.startsWith("onnerstag") -> Weekday.DONNERSTAG
+
       normalized.startsWith("freitag") || normalized.startsWith("reita") -> Weekday.FREITAG
+
       else -> null
     }
   }
@@ -341,7 +352,7 @@ class LunchResolverSuppenkulttour(
       result
         .replace(Regex("""\s*,\s*[a-zı]$"""), "")
         .replace(Regex("""\s*-\s*"""), "-")
-        .trim(' ', ',', ';', '.', '-', '—', '‘', '£')
+        .trim(' ', ',', ';', '.', '-', '—', '‘', '£', '&')
     if (result.count { it == '„' } > result.count { it == '“' }) result += "“"
     return result
   }
