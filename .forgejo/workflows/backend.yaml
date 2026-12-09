@@ -111,7 +111,7 @@ jobs:
     steps:
       - name: checkout
         uses: actions/checkout@main
-      - uses: https://data.forgejo.org/forgejo/download-artifact@v4
+      - uses: https://data.forgejo.org/forgejo/download-artifact@v7
         with:
           name: backend-app.jar
           path: backend-spring-kotlin/build/libs
