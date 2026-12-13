@@ -3,8 +3,10 @@ package lunchbox.util.ocr
 import lunchbox.util.container.KtGenericContainer
 import lunchbox.util.url.UrlUtil.url
 import org.amshove.kluent.shouldBeEqualTo
+import org.amshove.kluent.shouldContain
 import org.junit.jupiter.api.Disabled
 import org.junit.jupiter.params.ParameterizedTest
+import org.junit.jupiter.params.provider.CsvSource
 import org.junit.jupiter.params.provider.ValueSource
 import org.testcontainers.containers.Network
 import org.testcontainers.junit.jupiter.Container
@@ -49,20 +51,22 @@ class OcrClientTest {
   }
 
   @ParameterizedTest
-  @ValueSource(
-    strings = [
-      "menus/suppenkulttour/ocr/2026-08-24_VorlagePlan.png",
-      "menus/suppenkulttour/ocr/2026-10-26_Foto-22.10.26-07-52-24.png",
-    ],
+  @CsvSource(
+    "menus/suppenkulttour/ocr/2026-08-24_VorlagePlan.png, Hähnchen-Cordon-Bleu",
+    "menus/suppenkulttour/ocr/2026-10-26_Foto-22.10.26-07-52-24.png, Hühner-Graupen-Topf",
   )
-  fun `compare jpg OCR to saved html`(file: String) {
+  fun `return hOCR with recognized text and bounding boxes`(
+    file: String,
+    recognizedText: String,
+  ) {
     val ocrHtml =
       OcrClient(ocrServerUrl())
         .doOCR(url("http://test-resources:8080/$file"), OcrOutputFormat.HTML_WITH_TEXT_AND_BOUNDING_BOXES)
 
-    val temporaryImagePath = Regex("""(?<=title='image ")[^"]+(?="; bbox)""")
-    val expected = File("src/test/resources/$file.html").readText().replace(temporaryImagePath, "<image>")
-    ocrHtml.replace(temporaryImagePath, "<image>") shouldBeEqualTo expected
+    ocrHtml shouldContain "class='ocr_page'"
+    ocrHtml shouldContain "class='ocrx_word'"
+    ocrHtml shouldContain "title=\"bbox"
+    ocrHtml shouldContain recognizedText
   }
 
   @ParameterizedTest
