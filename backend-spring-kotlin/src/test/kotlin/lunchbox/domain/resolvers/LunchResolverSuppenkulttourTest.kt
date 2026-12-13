@@ -717,6 +717,52 @@ class LunchResolverSuppenkulttourTest {
           ),
       )
     }
+
+    @Test
+    fun `resolve offers for week of 2026-12-14`() {
+      assertOcrOffers(
+        "2026-12-14",
+        "2026-12-14_wochenkarte-2026-12-14-1.png.html",
+        middlePrice = "7.00",
+        weekly =
+          listOf(
+            ExpectedOffer(
+              "Oma’s Hühnersuppe",
+              "klare Brühe mit Hühnchenfleisch, Pastinaken, Möhren, Lauch, Sellerie, dazu wahlweise Nudeln (enthalten Gluten aus Weizen)",
+            ),
+            ExpectedOffer(
+              "Soul Soup",
+              "rote Linsen, Apfelstücke, mildes Curry, Kurkuma und cremige Kokosmilch",
+              setOf("vegan"),
+            ),
+          ),
+        daily =
+          listOf(
+            ExpectedOffer(
+              "Maronen-Kartoffel-Creme",
+              "geröstete Maronen, Kartoffeln und Sahne, verfeinert mit Muskat, Thymian und einem Hauch Orangenschale, wahlweise mit gerösteten Brotcroutons (enthalten Gluten aus Weizen)",
+              setOf("vegetarisch"),
+            ),
+            ExpectedOffer(
+              "Pasta „Carbonara Nuova“",
+              "Penne mit Schinkenwürfeln und Champignons in einer cremigen Käse-Sahne-Soße, verfeinert mit Parmesan, schwarzem Pfeffer und frischer Petersilie",
+            ),
+            ExpectedOffer(
+              "Süßkartoffel-Erdnusstopf",
+              "Süßkartoffeln, Kichererbsen, schwarze Linsen, geröstete Erdnüsse, Kartoffeln und Paprika, abgeschmeckt mit Curry, Ingwer und Kokosmilch",
+              setOf("vegan"),
+            ),
+            ExpectedOffer(
+              "Thai Sweet Chili Pork",
+              "zartes Schweinefleisch, Kartoffeln, Möhren, Paprika, Bambussprossen und grüne Bohnen, in einer süßlich-pikanten Brühe, abgeschmeckt mit Ingwer, Sojasoße, Sweet Chili und Limette",
+            ),
+            ExpectedOffer(
+              "Philly Cheesesteak Soup",
+              "saftige Rindfleischstreifen, gebratene Champignons, Paprika, Kartoffeln und geschmorte Zwiebeln in einer cremigen Cheddar-Käsesoße, abgeschmeckt mit schwarzem Pfeffer und einem Hauch geräucherter Paprika",
+            ),
+          ),
+      )
+    }
   }
 
   private data class ExpectedOffer(

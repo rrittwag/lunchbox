@@ -186,7 +186,7 @@ class LunchResolverSuppenkulttour(
       text.contains("WOCHENSUPPEN", ignoreCase = true) ||
       text.contains("TAGESSUPPEN", ignoreCase = true) ||
       text.contains("GANZE WOCHE", ignoreCase = true) ||
-      Regex("""\d{2}\.\d{2}.*-.*\d{2}\.\d{2}""").containsMatchIn(text) ||
+      Regex("""\d{2}\.\d{2}(?:\.\d{2,4})?""").containsMatchIn(text) ||
       Regex("""\d{7,9}""").containsMatchIn(text) ||
       (
         !text.contains("€") &&
@@ -270,6 +270,7 @@ class LunchResolverSuppenkulttour(
     replace(Regex("""(?i)\biı\s+n\b"""), "in")
       .replace(Regex("""(?i)\bki\s+idneybohnen\b"""), "Kidneybohnen")
       .replace(Regex("""(?i)\bkräut\s*‚?er-"""), "Kräuter-")
+      .replace(Regex("""(?i)\beitscr\b"""), "einer")
 
   private fun removeLeadingOcrArtifacts(text: String): String =
     text
@@ -352,7 +353,7 @@ class LunchResolverSuppenkulttour(
       result
         .replace(Regex("""\s*,\s*[a-zı]$"""), "")
         .replace(Regex("""\s*-\s*"""), "-")
-        .trim(' ', ',', ';', '.', '-', '—', '‘', '£', '&')
+        .trim(' ', ',', ';', '.', '-', '—', '‘', '£', '&', '|')
     if (result.count { it == '„' } > result.count { it == '“' }) result += "“"
     return result
   }

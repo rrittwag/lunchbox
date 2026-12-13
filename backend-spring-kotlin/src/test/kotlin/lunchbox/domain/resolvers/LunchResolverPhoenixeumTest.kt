@@ -230,10 +230,30 @@ class LunchResolverPhoenixeumTest {
     )
   }
 
+  @Test
+  fun `resolve offers for week of 2026-12-14`() {
+    assertOcrOffers(
+      "2026-12-14",
+      "2026-12-14_wochenkarte-2026-12-14-1.png.html",
+      ExpectedOcrOffer(
+        "Geschmortes Pilzragout mit Semmelknödeln",
+        "herzhaftes Ragout aus Champignons, Kräuterseitlingen, Möhren und Lauch in einer cremigen Rahmsoße mit Thymian und frischer Petersilie, dazu Semmelknödel",
+        "9.00",
+        setOf("vegetarisch"),
+      ),
+      ExpectedOcrOffer(
+        "Entenkeule mit Brokkoli-Mandel-Gratin",
+        "knusprige Entenkeule an kräftiger Bratensoße, dazu Brokkoli-Mandel-Gratin mit Sauce Hollandaise und goldbraunen Herzogenkartoffeln",
+        "9.50",
+      ),
+    )
+  }
+
   private data class ExpectedOcrOffer(
     val name: String,
     val description: String,
     val price: String,
+    val tags: Set<String> = emptySet(),
   )
 
   private fun assertOcrOffers(
@@ -254,7 +274,7 @@ class LunchResolverPhoenixeumTest {
           mondayAndTuesday.description,
           day,
           euro(mondayAndTuesday.price),
-          emptySet(),
+          mondayAndTuesday.tags,
           providerId,
         )
     }
@@ -266,7 +286,7 @@ class LunchResolverPhoenixeumTest {
           wednesdayAndThursday.description,
           day,
           euro(wednesdayAndThursday.price),
-          emptySet(),
+          wednesdayAndThursday.tags,
           providerId,
         )
     }

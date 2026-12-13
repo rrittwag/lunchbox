@@ -155,6 +155,9 @@ class LunchResolverPhoenixeum(
         if (rightWords.isNotEmpty() && leftWords
             .lastOrNull()
             ?.second
+            ?.equals("mit", ignoreCase = true) != true && leftWords
+            .lastOrNull()
+            ?.second
             ?.firstOrNull()
             ?.isLowerCase() == true
         ) {
@@ -202,6 +205,16 @@ class LunchResolverPhoenixeum(
 
     var title = cleanupOcrTitle(content.first())
     var description = content.drop(1).joinOcrDescription()
+    val titleContinuation =
+      content
+        .getOrNull(1)
+        ?.takeIf { title.endsWith(" mit", ignoreCase = true) && it.contains("vegetarisch", ignoreCase = true) }
+        ?.substringBefore(" - ")
+        ?.trim()
+    if (!titleContinuation.isNullOrBlank()) {
+      title = cleanupOcrTitle("$title $titleContinuation")
+      description = content.drop(2).joinOcrDescription()
+    }
     if (title.endsWith(" mit", ignoreCase = true)) {
       title = title.dropLast(4)
       description = "mit $description"
@@ -258,6 +271,10 @@ class LunchResolverPhoenixeum(
 
   private fun isOcrAnnotation(text: String): Boolean =
     text.contains("(Gluten aus Weizen)", ignoreCase = true) ||
+      (
+        text.contains("enthält Gluten aus Weizen", ignoreCase = true) &&
+          Regex("""(?i)^[a-zı][,;]""").containsMatchIn(text)
+      ) ||
       text.matches(
         Regex(
           """(?i)^(?:(?:[a-zı]|\d+)\s*[,;]\s*)*(?:enth?[aä]tt|enth[aä]lt|Gluten)(?:\s+.*)?$""",
