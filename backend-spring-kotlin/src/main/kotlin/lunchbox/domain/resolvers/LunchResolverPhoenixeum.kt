@@ -1,4 +1,4 @@
-@file:Suppress("LongMethod")
+@file:Suppress("LongMethod", "CyclomaticComplexMethod")
 
 package lunchbox.domain.resolvers
 
